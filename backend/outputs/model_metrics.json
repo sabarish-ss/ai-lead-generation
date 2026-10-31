@@ -1,0 +1,155 @@
+{
+  "category_task": {
+    "logistic_regression": {
+      "model_name": "logistic_regression",
+      "task": "category",
+      "roc_auc": 0.9965,
+      "precision": 0.995,
+      "recall": 0.9615,
+      "f1": 0.978,
+      "brier_score": 0.0138,
+      "confusion_matrix": [
+        [
+          291,
+          1
+        ],
+        [
+          8,
+          200
+        ]
+      ]
+    },
+    "random_forest": {
+      "model_name": "random_forest",
+      "task": "category",
+      "roc_auc": 0.9954,
+      "precision": 0.9951,
+      "recall": 0.9712,
+      "f1": 0.983,
+      "brier_score": 0.0165,
+      "confusion_matrix": [
+        [
+          291,
+          1
+        ],
+        [
+          6,
+          202
+        ]
+      ]
+    },
+    "decision_tree": {
+      "model_name": "decision_tree",
+      "task": "category",
+      "roc_auc": 0.9813,
+      "precision": 0.995,
+      "recall": 0.9567,
+      "f1": 0.9755,
+      "brier_score": 0.0197,
+      "confusion_matrix": [
+        [
+          291,
+          1
+        ],
+        [
+          9,
+          199
+        ]
+      ]
+    }
+  },
+  "plan_task": {
+    "logistic_regression": {
+      "model_name": "logistic_regression",
+      "task": "plan",
+      "roc_auc": 0.9047,
+      "precision": 0.7426,
+      "recall": 0.7812,
+      "f1": 0.7614,
+      "brier_score": 0.108,
+      "confusion_matrix": [
+        [
+          362,
+          52
+        ],
+        [
+          42,
+          150
+        ]
+      ]
+    },
+    "random_forest": {
+      "model_name": "random_forest",
+      "task": "plan",
+      "roc_auc": 0.9311,
+      "precision": 0.8333,
+      "recall": 0.7812,
+      "f1": 0.8065,
+      "brier_score": 0.0877,
+      "confusion_matrix": [
+        [
+          384,
+          30
+        ],
+        [
+          42,
+          150
+        ]
+      ]
+    },
+    "decision_tree": {
+      "model_name": "decision_tree",
+      "task": "plan",
+      "roc_auc": 0.9252,
+      "precision": 0.8284,
+      "recall": 0.7292,
+      "f1": 0.7756,
+      "brier_score": 0.0907,
+      "confusion_matrix": [
+        [
+          385,
+          29
+        ],
+        [
+          52,
+          140
+        ]
+      ]
+    }
+  },
+  "feature_importance_rf_category": {
+    "has_interest": 0.8883,
+    "renewal_urgency": 0.0236,
+    "budget_normalized": 0.0233,
+    "age_normalized": 0.0174,
+    "income_band_ordinal": 0.0105,
+    "has_renewal_in_category": 0.0086,
+    "relevant_asset_status": 0.0073,
+    "dependants_count": 0.0058,
+    "employment_type_encoded": 0.0044,
+    "city_tier": 0.0034,
+    "family_cover_flag": 0.003,
+    "is_existing_customer": 0.0025,
+    "has_dependants": 0.0018
+  },
+  "feature_importance_rf_plan": {
+    "has_interest": 0.5582,
+    "cover_ratio": 0.0859,
+    "premium_to_budget_ratio": 0.0736,
+    "budget_normalized": 0.0633,
+    "plan_premium_normalized": 0.0491,
+    "age_normalized": 0.0389,
+    "company_priority": 0.0246,
+    "income_band_ordinal": 0.0221,
+    "plan_tier_ordinal": 0.0186,
+    "dependants_count": 0.0134,
+    "relevant_asset_status": 0.0112,
+    "employment_type_encoded": 0.0079,
+    "family_cover_flag": 0.0071,
+    "city_tier": 0.0071,
+    "is_existing_customer": 0.0065,
+    "renewal_urgency": 0.0058,
+    "has_dependants": 0.0045,
+    "has_renewal_in_category": 0.0022
+  }
+}

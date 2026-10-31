@@ -1,0 +1,24 @@
+{
+  "icp_weights": {
+    "interest_match": 0.30,
+    "budget_alignment": 0.20,
+    "cover_match": 0.15,
+    "family_need": 0.10,
+    "renewal_timing": 0.10,
+    "existing_relationship": 0.15
+  },
+  "ranking_weights": {
+    "icp_score": 0.35,
+    "category_propensity": 0.25,
+    "plan_propensity": 0.30,
+    "company_priority": 0.10
+  },
+  "fit_thresholds": {
+    "high": 0.7,
+    "medium": 0.4
+  },
+  "high_priority_lead_threshold": 0.75,
+  "random_seed": 42,
+  "synthetic_training_size": 500,
+  "default_model": "random_forest"
+}
