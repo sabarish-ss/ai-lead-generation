@@ -1,17 +1,17 @@
 {
   "icp_weights": {
-    "interest_match": 0.30,
-    "budget_alignment": 0.20,
+    "interest_match": 0.6,
+    "budget_alignment": 0.2,
     "cover_match": 0.15,
-    "family_need": 0.10,
-    "renewal_timing": 0.10,
+    "family_need": 0.1,
+    "renewal_timing": 0.1,
     "existing_relationship": 0.15
   },
   "ranking_weights": {
     "icp_score": 0.35,
     "category_propensity": 0.25,
-    "plan_propensity": 0.30,
-    "company_priority": 0.10
+    "plan_propensity": 0.3,
+    "company_priority": 0.1
   },
   "fit_thresholds": {
     "high": 0.7,
